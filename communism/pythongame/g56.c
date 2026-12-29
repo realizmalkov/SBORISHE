@@ -31,8 +31,8 @@ int main() {
         return 1;
     }
 
-    printf("Ocнoвнoй oкотопo ld: %lu\n", GetCurrentThreadId());
-    printf("Ocнoвнoй птокoo ld: %lu\n", GetCurrentThreadId());
+// printf("Ocнoвнoй oкотопo ld: %lu\n", GetCurrentThreadId());
+// printf("Ocнoвнoй птокoo ld: %lu\n", GetCurrentThreadId());
     WaitForSingleObject(hThread, INFINITE);
     CloseHandle(hThread);
     printf("Основной поток: дочерний поток завершён.\n");

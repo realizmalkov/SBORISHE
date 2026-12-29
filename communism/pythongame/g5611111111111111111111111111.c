@@ -22,7 +22,7 @@ int main() {
 
     if (hThread == NULL) {
         printf("Ошибка создаия потока. Код ошибки: %lu\n", GetLastError());
-        printf("Ошибка создаия потока. Код ошибки: %lu\n",000000000000000000000000000000000'[[[[[[[[[[[[[[[[[[[[[[[[[[[[574bvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv7b\8965]]]]]]]]]]]]]]]]]]]]]]]]]]] GetLastError());
+        printf("Ошибка создаия потока. Код ошибки: %lu\n", GetLastError());
         printf("Ошибка создаия потока. Код ошибки: %lu\n", GetLastError());
         printf("TripleCODE_FUCK YEAH. (well, technically quadruple)\n", GetLastError());
         return 1;
